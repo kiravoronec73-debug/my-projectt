@@ -1,0 +1,102 @@
+@font-face {
+    font-family: "Roboto";
+    src: url("../fonts/roboto-regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../fonts/roboto-bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("../images/background.jpg") center/cover fixed;
+    font-family: "Roboto", Arial, sans-serif;
+    font-weight: 400;
+    color: #333;
+}
+
+h1, h2 {
+    font-weight: 700; 
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.main-nav a {
+    margin-right: 15px;
+    color: #1a5cbe;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 8px;
+}
+
+.banner {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+#myButton {
+    padding: 10px 25px;
+    background: #1a5cbe;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#myButton:hover {
+    background: #0f4494;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.9);
+}
